@@ -37,7 +37,7 @@ extensions = [
     "sphinx.ext.intersphinx",
     "sphinx.ext.viewcode",
     "sphinx.ext.doctest",
-    "sphinx.ext.imgconverter"
+    "sphinx.ext.imgconverter",
 ]
 
 autosectionlabel_prefix_document = True
@@ -45,7 +45,10 @@ autosectionlabel_prefix_document = True
 intersphinx_mapping = {
     "redbot": ("https://docs.discord.red/en/stable", None),
     "pyinaturalist": ("https://pyinaturalist.readthedocs.io/en/main", None),
-    "pyinaturalist_convert": ("https://pyinaturalist-convert.readthedocs.io/en/main", None)
+    "pyinaturalist_convert": (
+        "https://pyinaturalist-convert.readthedocs.io/en/main",
+        None,
+    ),
 }
 
 # Add any paths that contain templates here, relative to this directory.

@@ -1,0 +1,39 @@
+name: Dronefly-doc
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # dronefly-doc itself supports 3.11-3.12, but it depends on
+        # `dronefly @ git+...@main`, which caps at <3.12. uv will happily
+        # install it from the lock anyway, so testing 3.12 would exercise an
+        # unsupported combination.
+        python-version: ["3.11"]
+      fail-fast: false
+
+    steps:
+    - uses: actions/checkout@v7.0.0
+
+    - name: Install uv
+      uses: astral-sh/setup-uv@v8.3.2
+      with:
+        enable-cache: true
+        python-version: ${{ matrix.python-version }}
+
+    - name: Install dependencies
+      run: uv sync --locked
+
+    # Deliberately not `-W`: two upstream docstrings pulled in from
+    # `dronefly @ git+...@main` (inatcog.setup, inatcog.utils.get_dronefly_user_defaults)
+    # emit docutils "Unexpected indentation" errors, which would keep this job
+    # permanently red for a reason that cannot be fixed here.
+    - name: Build docs
+      run: uv run sphinx-build -b html docs _build

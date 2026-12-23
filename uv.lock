@@ -562,7 +562,7 @@ wheels = [
 
 [[package]]
 name = "dronefly-doc"
-version = "0.1.0"
+version = "0.7.0.dev1"
 source = { virtual = "." }
 dependencies = [
     { name = "dronefly" },

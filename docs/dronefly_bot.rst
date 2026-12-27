@@ -41,8 +41,12 @@ While some developers and some users may have an interest in the repository,
 most will find it simplest to just use the bot on Discord. You don't need to
 download anything from this site to do that.
 
-If you do want to run your own bot with the cogs from Dronefly repository on
-it, see the Installation instructions below.
+If you do want to run your own bot with the cogs from the Dronefly repository,
+see the `installation instructions
+<https://github.com/dronefly-garden/dronefly/blob/main/INSTALL.md>`__: `inatcog`
+cannot be installed through Red's Downloader at present, so either run it from a
+checkout (how the Dronefly bots themselves run) or use the last installable
+revision.
 
 ==================================
 User Guide - iNaturalist (inatcog)

@@ -18,9 +18,9 @@ sys.path.insert(0, os.path.abspath("../../dronefly"))
 
 # -- Project information -----------------------------------------------------
 
-project = "Dronefly"
-copyright = "2020-2026, Ben Armstrong and Michael Pirrello"
-author = "Ben Armstrong, Michael Pirrello"
+project = "Dronefly Project"
+copyright = "2020-2026, Dronefly Project team"
+author = "Dronefly Project team"
 programming_language = "py"
 
 

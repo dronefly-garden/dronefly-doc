@@ -15,6 +15,12 @@ Overview
 
 Dronefly is a bot for naturalists that gives users access to `iNaturalist
 <https://www.inaturalist.org>`__ on `Discord <https://discord.com>`__ chat.
+It is developed and maintained by the Dronefly Project team.
+
+The Dronefly Discord bot is the first thing we've built — and still our main
+application. The framework we're building out of its components is what will let
+us build the rest: other chat platforms, chat-style interfaces, and biodiversity
+platforms.
 
 Dronefly was made by and for members of the iNaturalist Discord server. You
 are welcome to join our community using this invite link:

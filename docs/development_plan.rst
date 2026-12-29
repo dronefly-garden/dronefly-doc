@@ -141,12 +141,12 @@ User
 We extend the iNaturalist concept of User by linking it to the Discord user
 identity. Members are registered by the mods of each server as they join
 and indicate assent to this registration by sharing their profile links.
-Access to user data is primarily through `my` search qualifier and :hash:
-reaction which adds a member's observation & species counts to a taxon
-display, linked to those observations on the web. These displays can
-handle counts from several members at once, allowing to gain insight
+Access to user data is primarily through the `my` search qualifier and the
+user button on a taxon display, which adds a member's observation & species
+counts to the display, linked to those observations on the web. These displays
+can handle counts from several members at once, allowing us to gain insight
 and inspiration through comparison, as well as to assist each other in
-identifying what they've found.
+identifying what we've found.
 
 -----
 Place
@@ -155,7 +155,7 @@ Places in iNat can be somewhat awkward to access. We support server member
 defined place abbreviations for places found via `[p]search place` as a
 convenient way to refer to them. Subsequently, the most common way to
 access place data is through the `from` qualifier in a command, or by
-pressing the :house: place reaction to add the member's "home place" to a
+pressing the home place button to add the member's "home place" to a
 taxon display.
 
 -------

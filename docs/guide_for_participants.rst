@@ -326,9 +326,8 @@ Dronefly Commands
 
 |image16| \ |image15| 
 
-Note that you can press the buttons below the image to generate
-reactions with information (shown above the image on the right) as
-follows:
+Note that you can press the buttons below the image to add information
+(shown above the image on the right) as follows:
 
 |image17| \ Will indicate the number of observations you’ve made
 
@@ -431,7 +430,8 @@ Search subcommands
 
 ``users`` - Search iNat users.
 
-Arrow reactions allow paging through pages of results. See
+Use the arrow buttons to page through results, and select a result from
+the menu to open it. See
 :ref:`guide_for_participants:Appendix C - Search Result Icons` for icons.
 
 |image69|

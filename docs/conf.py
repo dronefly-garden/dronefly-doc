@@ -4,16 +4,9 @@
 # list see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 
-# -- Path setup --------------------------------------------------------------
-
-# If extensions (or modules to document with autodoc) are in another directory,
-# add these directories to sys.path here. If the directory is relative to the
-# documentation root, use os.path.abspath to make it absolute, like shown here.
-#
-import os
-import sys
-
-sys.path.insert(0, os.path.abspath("../../dronefly"))
+# The autodoc modules come from the bot's editable install that `uv sync` sets
+# up (../dronefly, see .readthedocs.yml and .github/workflows/docs.yml); no
+# sys.path setup is needed here.
 
 
 # -- Project information -----------------------------------------------------

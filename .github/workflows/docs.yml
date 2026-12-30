@@ -23,6 +23,8 @@ jobs:
     # source, and its own path sources (../Red-DiscordBot, ../dronefly-discord,
     # ../dronefly-miner, with dronefly-core behind discord) need the members next
     # to it. Checking the repo out on its own makes `uv sync --locked` fail.
+    # The Read the Docs build makes the same checkouts in .readthedocs.yml
+    # (build.jobs.post_checkout); keep the two lists in step.
     - uses: actions/checkout@v7.0.0
       with:
         path: dronefly-doc

@@ -4,6 +4,19 @@ build:
   os: ubuntu-22.04
   tools:
     python: "3.11"
+  jobs:
+    # The docs autodoc the bot's source, so the sibling checkouts are needed
+    # here as they are in the CI workflow (see .github/workflows/docs.yml):
+    # the lock pins all five as editable path sources (../dronefly, with its
+    # own ../Red-DiscordBot, ../dronefly-discord, ../dronefly-miner and
+    # ../dronefly-core behind it). Read the Docs clones only this repo, so the
+    # siblings have to be fetched next to it.
+    post_checkout:
+      - git clone --depth 1 https://github.com/dronefly-garden/dronefly.git ../dronefly
+      - git clone --depth 1 https://github.com/dronefly-garden/dronefly-core.git ../dronefly-core
+      - git clone --depth 1 https://github.com/dronefly-garden/dronefly-discord.git ../dronefly-discord
+      - git clone --depth 1 https://github.com/dronefly-garden/dronefly-miner.git ../dronefly-miner
+      - git clone --depth 1 --branch dronefly/3.5 https://github.com/dronefly-garden/Red-DiscordBot.git ../Red-DiscordBot
 
 python:
   install:

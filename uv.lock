@@ -960,7 +960,7 @@ wheels = [
 
 [[package]]
 name = "dronefly"
-version = "0.7.0.dev3"
+version = "0.7.1.dev1"
 source = { editable = "../dronefly" }
 dependencies = [
     { name = "aiohttp-retry" },
@@ -998,7 +998,7 @@ dev = [
 
 [[package]]
 name = "dronefly-core"
-version = "0.7.0.dev3"
+version = "0.7.1.dev1"
 source = { editable = "../dronefly-core" }
 dependencies = [
     { name = "attrs" },
@@ -1041,7 +1041,7 @@ dev = [
 
 [[package]]
 name = "dronefly-discord"
-version = "0.7.0.dev3"
+version = "0.7.1.dev1"
 source = { editable = "../dronefly-discord" }
 dependencies = [
     { name = "discord-py" },
@@ -1072,7 +1072,7 @@ dev = [
 
 [[package]]
 name = "dronefly-doc"
-version = "0.7.0.dev3"
+version = "0.7.1.dev1"
 source = { virtual = "." }
 default-groups = "all"
 dependencies = [
@@ -1113,7 +1113,7 @@ dev = [
 
 [[package]]
 name = "dronefly-miner"
-version = "0.7.0.dev3"
+version = "0.7.1.dev1"
 source = { editable = "../dronefly-miner" }
 dependencies = [
     { name = "alembic" },
